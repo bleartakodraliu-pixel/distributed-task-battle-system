@@ -158,6 +158,7 @@ Rendi: **Coordinator -> Score -> Solver(s) -> Task**
 java -cp out coordinator.CoordinatorService [port]                                   # default 5000
 java -cp out score.ScoreService   <IP_coordinator[:port]> <IP_e_ketij_laptopi>
 java -cp out solver.SolverService <IP_coordinator[:port]> <emri> <IP_score> [yes|no] # yes = auto mode
+java -cp out solver.SolverGui     <IP_coordinator[:port]> <emri> <IP_score>          # Solver me dritare (Swing)
 java -cp out task.TaskService     <IP_coordinator[:port]> <IP_score>
 ```
 
@@ -229,6 +230,7 @@ Me **2 laptopa**: Laptop 1 = Coordinator + Score + Task, Laptop 2 = Solver.
 | Java RMI per scoreboard (opsionale)        | `ScoreboardRemote`, `Scoreboard`, thirrjet ne Task/Solver        |
 | JSON (opsionale)                           | `Message.toJson()` / `Message.fromJson()`                        |
 | Ruajtja ne file (opsionale)                | `Scoreboard` -> `scoreboard.txt`                                 |
+| GUI (opsionale)                            | `SolverGui` (Swing)                                              |
 
 ### Kerkesat funksionale
 
